@@ -43,6 +43,8 @@ against Tesla's lead in battery-electric vehicles. Washington's own
 registry would also be far more useful for range analysis if range were
 recorded for newer models.
 
+[EV Market Analysis in SQL](link to the new repo)
+
 ## Dashboard Preview
 ![Dashboard](images/page1.png)
 
